@@ -1,19 +1,19 @@
 # Hi there, I'm Bintang Darmawan
 
-```⚡ Computer Engineering Student | Cloud Architecture, Data Engineering & Cybersecurity Enthusiast```
+``` CompEng @ Unsri | Cloud Architecture & Cybersecurity Enthusiast```
 
 I specialize in building secure infrastructure, processing datasets, and engineering defensive security environments. Currently learning purple-teaming, and cloud computing.
 
 ---
 
-### 🌐 What I Do / Like
-* **Security** - Designing honeypot environments, building real-time SIEM pipelines, and penetration testing w/ automation.
-* **Data Engineering** - Processing, cleaning, and modeling multi-million row datasets for anomaly detection.
-* **Cloud & Infrastructure** - Architecting secure cloud topologies and managing network and server deployments.
+### What I Do / Like
+* **Security** &rarr; Designing honeypot environments, building real-time SIEM pipelines, and penetration testing w/ automation.
+* **Data Engineering** &rarr; Processing, cleaning, and modeling multi-million row datasets for anomaly detection.
+* **Cloud & Infrastructure** &rarr; Architecting secure cloud topologies and managing network and server deployments.
 
 ---
 
-### 🛠️ Stack
+### Stack
 
 | Category | Technologies |
 | :--- | :--- |
@@ -24,7 +24,7 @@ I specialize in building secure infrastructure, processing datasets, and enginee
 
 ---
 
-### 📂 Featured Projects
+### Featured Projects
 
 * **ELK Stack SIEM w/ Cowrie Honeypot**
   * Real-time SIEM infrastructure engineered using Cowrie honeypots and the ELK Stack (Elastic, Kibana, Filebeat).
