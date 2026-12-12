@@ -52,9 +52,6 @@ I build AWS cloud security pipelines, honeypot telemetry systems, and hardened w
 ### Connect
 
 <p align="left">
-  <a href="https://porto-silk-theta.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-porto--silk--theta.vercel.app-111827?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
   <a href="https://www.linkedin.com/in/bintang-darmawan/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Bintang_Darmawan-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
