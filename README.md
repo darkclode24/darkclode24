@@ -13,7 +13,7 @@ I have AWS SAA and MTCNA, which mostly means I know enough IAM and networking to
 | [AWS-SIEM](https://github.com/darkclode24/AWS-SIEM) | Cowrie SSH honeypot on EC2 with CloudWatch, Lambda, DynamoDB, Telegram alerts, and a WebGL threat globe. |
 | [island](https://github.com/darkclode24/island) | Tiny Windows desktop widget for calendar, media controls, a Pomodoro timer, and tasks I might actually finish. |
 
-Also on here: [groq-promptimizer](https://github.com/darkclode24/groq-promptimizer) (Chrome prompt rewriter), [traceroute-network-clustering](https://github.com/darkclode24/traceroute-network-clustering) (10 clustering algorithms on traceroute data), [qr-gym-app](https://github.com/darkclode24/qr-gym-app), and [lph-unsri-phplaravel](https://github.com/darkclode24/lph-unsri-phplaravel).
+Also on here: [groq-promptimizer](https://github.com/darkclode24/groq-promptimizer) (Chrome prompt rewriter) and [traceroute-network-clustering](https://github.com/darkclode24/traceroute-network-clustering) (10 clustering algorithms on traceroute data).
 
 ## Say hi
 
