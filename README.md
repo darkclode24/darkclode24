@@ -6,12 +6,12 @@
   </picture>
 </p>
 
-# hi, i'm bintang
+# Hey, i'm bintang
 
 currently into cloud security and cybersecurity. i build cloud infra and defensive labs, then try to break them before the bill breaks me
 
 mostly locking things down, occasionally locking myself out too
 
-## say hi
+## Say hi
 
 [LinkedIn](https://www.linkedin.com/in/bintang-darmawan) / [bintdar.dev@gmail.com](mailto:bintdar.dev@gmail.com)
