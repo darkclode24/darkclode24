@@ -10,7 +10,7 @@
 
 Computer Engineering grad from Sriwijaya University. I build AWS infrastructure and defensive security labs, then try to break them before the AWS bill breaks me.
 
-I have AWS SAA and MTCNA, which mostly means I know enough IAM and networking to lock myself out with confidence. My cat still looks silly.
+Currently focusing on cloud security and cybersecurity, which mostly means locking down IAM and networks and occasionally locking myself out too. My cat still looks silly.
 
 ## Things I built
 
