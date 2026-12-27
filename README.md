@@ -1,3 +1,11 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cat-nap-readme-dark.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/cat-nap-readme-light.gif" />
+    <img alt="Sleeping ginger tabby cat" src="./assets/cat-nap-readme-dark.gif" width="240" />
+  </picture>
+</p>
+
 # Hi, I'm Bintang Darmawan
 
 Computer Engineering grad from Sriwijaya University. I build AWS infrastructure and defensive security labs, then try to break them before the AWS bill breaks me.
